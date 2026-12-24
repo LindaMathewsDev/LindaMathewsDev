@@ -1,16 +1,17 @@
-## Hi there 👋
+# Greetings, I'm LindaMathewsDev
 
-<!--
-**LindaMathewsDev/LindaMathewsDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer. Thinking in code.
 
-Here are some ideas to get you started:
+Cloud engineer | R. Turning ideas into code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A few things about me:** Network engineer · Python, Go & Rust.
+
+**Right now:** Learning C and Java; Building a local-first app.
+
+**Languages:** Speaks Swedish & English
+
+**When I'm not coding:** Into coffee and vinyl records. Will happily debate editor themes.
+
+**Tech I use:** Rust & WebAssembly, OCaml, Java, Dart, JavaScript, Swift & iOS
+
+Have a good one!
